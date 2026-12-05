@@ -11,7 +11,7 @@
   "last_morning_slot_date": "2026-10-15",
   "last_evening_slot_date": "2026-10-15",
   "utc_offset_seconds": -18000,
-  "last_handled_date": "2026-12-04",
+  "last_handled_date": "2026-12-05",
   "history": [
     {
       "wash_day": "2026-10-16",
@@ -1548,6 +1548,38 @@
       "title": "🚫 Skip the wash",
       "body": "Rain today (100% chance), wait it out. Next dry day: tomorrow.",
       "deliver_at": "2026-12-04T13:00:00Z"
+    },
+    {
+      "wash_day": "2026-12-05",
+      "verdict": "no",
+      "decided_at": "2026-12-05T10:29:36Z",
+      "forecast": [
+        {
+          "date": "2026-12-05",
+          "mm": 0.0,
+          "prob": 0.07,
+          "wet": false
+        },
+        {
+          "date": "2026-12-06",
+          "mm": 20.28,
+          "prob": 1.0,
+          "wet": true
+        },
+        {
+          "date": "2026-12-07",
+          "mm": 3.51,
+          "prob": 0.95,
+          "wet": true
+        },
+        {
+          "date": "2026-12-08",
+          "mm": 0.0,
+          "prob": 0.07,
+          "wet": false
+        }
+      ],
+      "notified": false
     }
   ]
 }
