@@ -1,8 +1,8 @@
 {
   "last_run_utc": "2026-10-16T04:47:20Z",
   "last_verdict": "good",
-  "last_notified_verdict": "no",
-  "last_notified_at": "2026-12-04T13:00:00Z",
+  "last_notified_verdict": "good",
+  "last_notified_at": "2026-12-07T13:00:00Z",
   "location": "Toronto",
   "location_query": "Toronto, Ontario",
   "location_lat": "43.6534817",
@@ -11,7 +11,7 @@
   "last_morning_slot_date": "2026-10-15",
   "last_evening_slot_date": "2026-10-15",
   "utc_offset_seconds": -18000,
-  "last_handled_date": "2026-12-06",
+  "last_handled_date": "2026-12-07",
   "history": [
     {
       "wash_day": "2026-10-16",
@@ -1612,6 +1612,41 @@
         }
       ],
       "notified": false
+    },
+    {
+      "wash_day": "2026-12-07",
+      "verdict": "good",
+      "decided_at": "2026-12-07T07:50:08Z",
+      "forecast": [
+        {
+          "date": "2026-12-07",
+          "mm": 0.1,
+          "prob": 0.57,
+          "wet": false
+        },
+        {
+          "date": "2026-12-08",
+          "mm": 0.1,
+          "prob": 0.07,
+          "wet": false
+        },
+        {
+          "date": "2026-12-09",
+          "mm": 0.0,
+          "prob": 0.03,
+          "wet": false
+        },
+        {
+          "date": "2026-12-10",
+          "mm": 0.0,
+          "prob": 0.4,
+          "wet": false
+        }
+      ],
+      "notified": true,
+      "title": "☀️ Good day for a wash",
+      "body": "Dry for the next 5 days. Go for it.",
+      "deliver_at": "2026-12-07T13:00:00Z"
     }
   ]
 }
