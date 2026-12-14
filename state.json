@@ -11,7 +11,7 @@
   "last_morning_slot_date": "2026-10-15",
   "last_evening_slot_date": "2026-10-15",
   "utc_offset_seconds": -18000,
-  "last_handled_date": "2026-12-13",
+  "last_handled_date": "2026-12-14",
   "history": [
     {
       "wash_day": "2026-10-16",
@@ -1777,6 +1777,38 @@
           "date": "2026-12-16",
           "mm": 0.0,
           "prob": 0.43,
+          "wet": false
+        }
+      ],
+      "notified": false
+    },
+    {
+      "wash_day": "2026-12-14",
+      "verdict": "no",
+      "decided_at": "2026-12-14T05:32:47Z",
+      "forecast": [
+        {
+          "date": "2026-12-14",
+          "mm": 26.2,
+          "prob": 1.0,
+          "wet": true
+        },
+        {
+          "date": "2026-12-15",
+          "mm": 1.52,
+          "prob": 0.98,
+          "wet": true
+        },
+        {
+          "date": "2026-12-16",
+          "mm": 0.0,
+          "prob": 0.3,
+          "wet": false
+        },
+        {
+          "date": "2026-12-17",
+          "mm": 0.14,
+          "prob": 0.55,
           "wet": false
         }
       ],
