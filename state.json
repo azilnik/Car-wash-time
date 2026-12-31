@@ -1,8 +1,8 @@
 {
   "last_run_utc": "2026-10-16T04:47:20Z",
   "last_verdict": "good",
-  "last_notified_verdict": "maybe",
-  "last_notified_at": "2026-12-30T13:00:00Z",
+  "last_notified_verdict": "no",
+  "last_notified_at": "2026-12-31T13:00:00Z",
   "location": "Toronto",
   "location_query": "Toronto, Ontario",
   "location_lat": "43.6534817",
@@ -11,7 +11,7 @@
   "last_morning_slot_date": "2026-10-15",
   "last_evening_slot_date": "2026-10-15",
   "utc_offset_seconds": -18000,
-  "last_handled_date": "2026-12-30",
+  "last_handled_date": "2026-12-31",
   "history": [
     {
       "wash_day": "2026-10-16",
@@ -2323,6 +2323,41 @@
       "title": "🤔 Maybe wash it",
       "body": "Dry today and tomorrow, then rain Fri (80% chance). Your call. Next dry stretch: Sat onward (5 days).",
       "deliver_at": "2026-12-30T13:00:00Z"
+    },
+    {
+      "wash_day": "2026-12-31",
+      "verdict": "no",
+      "decided_at": "2026-12-31T09:13:48Z",
+      "forecast": [
+        {
+          "date": "2026-12-31",
+          "mm": 0.0,
+          "prob": 0.1,
+          "wet": false
+        },
+        {
+          "date": "2027-01-01",
+          "mm": 1.2,
+          "prob": 0.75,
+          "wet": true
+        },
+        {
+          "date": "2027-01-02",
+          "mm": 0.38,
+          "prob": 0.47,
+          "wet": true
+        },
+        {
+          "date": "2027-01-03",
+          "mm": 0.0,
+          "prob": 0.02,
+          "wet": false
+        }
+      ],
+      "notified": true,
+      "title": "🚫 Skip the wash",
+      "body": "Snow tomorrow (80% chance), wait it out. Next dry stretch: Sun onward (3 days).",
+      "deliver_at": "2026-12-31T13:00:00Z"
     }
   ]
 }
