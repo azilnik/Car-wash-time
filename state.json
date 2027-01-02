@@ -1,8 +1,8 @@
 {
   "last_run_utc": "2026-10-16T04:47:20Z",
   "last_verdict": "good",
-  "last_notified_verdict": "no",
-  "last_notified_at": "2026-12-31T13:00:00Z",
+  "last_notified_verdict": "freeze",
+  "last_notified_at": "2027-01-02T13:00:00Z",
   "location": "Toronto",
   "location_query": "Toronto, Ontario",
   "location_lat": "43.6534817",
@@ -11,7 +11,7 @@
   "last_morning_slot_date": "2026-10-15",
   "last_evening_slot_date": "2026-10-15",
   "utc_offset_seconds": -18000,
-  "last_handled_date": "2027-01-01",
+  "last_handled_date": "2027-01-02",
   "history": [
     {
       "wash_day": "2026-10-16",
@@ -2390,6 +2390,41 @@
         }
       ],
       "notified": false
+    },
+    {
+      "wash_day": "2027-01-02",
+      "verdict": "freeze",
+      "decided_at": "2027-01-02T08:21:18Z",
+      "forecast": [
+        {
+          "date": "2027-01-02",
+          "mm": 0.0,
+          "prob": 0.0,
+          "wet": false
+        },
+        {
+          "date": "2027-01-03",
+          "mm": 0.0,
+          "prob": 0.0,
+          "wet": false
+        },
+        {
+          "date": "2027-01-04",
+          "mm": 0.0,
+          "prob": 0.0,
+          "wet": false
+        },
+        {
+          "date": "2027-01-05",
+          "mm": 0.0,
+          "prob": 0.16,
+          "wet": false
+        }
+      ],
+      "notified": true,
+      "title": "🥶 Too cold for a wash",
+      "body": "Tonight drops to -8°C; a fresh wash would freeze on the car.",
+      "deliver_at": "2027-01-02T13:00:00Z"
     }
   ]
 }
